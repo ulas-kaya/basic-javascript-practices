@@ -73,27 +73,58 @@ let ucetambolunenler,
 
 // 3a çözümü
 
-/* kodlar buraya */
+enbuyuk = sayılar[0];
+enkucuk = sayılar[0];
 
+for (let i = 0; i < sayilar.length; i++){
+	if (sayilar[i] > enbuyuk) {
+		enbuyuk = sayilar[i];
+	}
+	if (sayilar[i] < enkucuk) {
+		enkucuk = sayilar[i];
+	}
+}
+console.log("En büyük sayı: " + enbuyuk);
+console.log("En küçük sayı: " + enkucuk);	
 // 3b çözümü:
-
-/* kodlar buraya */
+ucetambolunenler =[];
+sayilar.forEach((sayi) => {
+	if (sayi % 3 === 0) {
+		ucetambolunenler.push(sayi);
+	}
+});
+console.log(ucetambolunenler);
 
 // 3c çözümü:
 
-/* kodlar buraya */
-
+ucetambolunenlerintoplami = ucetambolunenler.reduce((toplam, sayi) => toplam + sayi, 0);
 // 3d çözümü
+besyuzdenkucuksayilar = sayilar.filter((sayi) => sayi < 500);
 
-/* kodlar buraya */
 
 // 3e çözümü
+siralisayılar = besyuzdenkucuksayilar.sort((a,b) => a-b);
+console.log(siralisayilar);
 
-/* kodlar buraya */
 
 // 3f çözümü
 
-/* kodlar buraya */
+tekraredensayilar = [];
+let tekrarsayaci = {};
+
+for ( let i = 0; i < sayilar.length; i++) {
+	let sayi = sayilar[i];
+	if (tekrarsayaci[sayi]) {
+		tekrarsayaci[sayi]++;
+	} else {
+		tekrarsayaci[sayi] = 1;
+	}
+
+	for (let i in tekarsayaci) {
+		if (tekrarsayaci[i] > 0) {
+			tekraredensayilar.push(`${i} sayısı ${tekrarsayaci[i]} kere tekrar edilmiştir`)
+
+console.log(tekraredensayilar);
 
 /*  Bu satırın aşağısındaki kodları lütfen değiştirmeyin  */
 module.exports = {
