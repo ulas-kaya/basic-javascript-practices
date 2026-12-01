@@ -73,8 +73,8 @@ let ucetambolunenler,
 
 // 3a çözümü
 
-enbuyuk = sayılar[0];
-enkucuk = sayılar[0];
+enbuyuk = sayilar[0];
+enkucuk = sayilar[0];
 
 for (let i = 0; i < sayilar.length; i++){
 	if (sayilar[i] > enbuyuk) {
@@ -97,13 +97,13 @@ console.log(ucetambolunenler);
 
 // 3c çözümü:
 
-ucetambolunenlerintoplami = ucetambolunenler.reduce((toplam, sayi) => toplam + sayi, 0);
+ucebolunenlerintoplami = ucetambolunenler.reduce((toplam, sayi) => toplam + sayi, 0);
 // 3d çözümü
 besyuzdenkucuksayilar = sayilar.filter((sayi) => sayi < 500);
 
 
 // 3e çözümü
-siralisayılar = besyuzdenkucuksayilar.sort((a,b) => a-b);
+siralisayilar = besyuzdenkucuksayilar.sort((a,b) => a-b);
 console.log(siralisayilar);
 
 
@@ -120,10 +120,15 @@ for ( let i = 0; i < sayilar.length; i++) {
 		tekrarsayaci[sayi] = 1;
 	}
 
-	for (let i in tekarsayaci) {
-		if (tekrarsayaci[i] > 0) {
-			tekraredensayilar.push(`${i} sayısı ${tekrarsayaci[i]} kere tekrar edilmiştir`)
+	
 
+
+
+for (let key in tekrarsayaci) {
+		if (tekrarsayaci[key] > 1) {
+			tekraredensayilar.push(`${key} sayısı ${tekrarsayaci[key]} kere tekrar edilmiştir`)
+		}
+	}
 console.log(tekraredensayilar);
 
 /*  Bu satırın aşağısındaki kodları lütfen değiştirmeyin  */
